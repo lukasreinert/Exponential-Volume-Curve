@@ -1,5 +1,5 @@
-# YouTube Exponential Volume Slider
-Makes the YouTube video volume slider exponential so it's easier to select lower volumes.
+# Exponential Volume Curve
+Makes the YouTube, Youtube Music and Disney+ volume exponential so it's easier to select lower volumes.
 
 Humans perceive loudness logarithmically, so exponential scaling makes the slider feel more natural and precise at low volumes.
 
@@ -25,5 +25,5 @@ Visit the script page on Greasy Fork and click **Install**:
 
 1. Open your user script manager (e.g., Tampermonkey).  
 2. Create a new user script.  
-3. Copy and paste the code from [`youtube_exponential_volume_slider.js`](https://raw.githubusercontent.com/lukasreinert/YouTube-Exponential-Volume-Slider/refs/heads/main/youtube_exponential_volume_slider.js).  
+3. Copy and paste the code from [`exponential_volume_curve.js`](https://raw.githubusercontent.com/lukasreinert/Exponential-Volume-Curve/refs/heads/main/exponential_volume_curve.js).  
 4. Save the script and reload YouTube.
