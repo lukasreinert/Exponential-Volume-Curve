@@ -1,10 +1,11 @@
 // ==UserScript==
 // @name         Exponential Volume Curve for Streaming Services
 // @namespace    https://www.tampermonkey.net/
-// @version      1.4.0
-// @description  Applies a configurable exponential volume curve to Youtube, Netflix, Prime Video and Disney+.
+// @version      1.4.1
+// @description  Applies a configurable exponential volume curve to YouTube, YouTube Music, Netflix, Prime Video and Disney+.
 // @author       Lukas Reinert
 // @match        https://www.youtube.com/*
+// @match        https://music.youtube.com/*
 // @match        https://www.netflix.com/*
 // @match        https://www.amazon.de/gp/video/*
 // @match        https://www.primevideo.com/*
@@ -20,6 +21,7 @@
 
     const SERVICE_EXPONENTS = {
         youtube: 2.5,
+        youtubeMusic: 1.4,
         netflix: 1.3,
         primeVideo: 2.5,
         disneyPlus: 2.5,
@@ -28,6 +30,10 @@
 
     function getService() {
         const host = location.hostname;
+
+        if (host === 'music.youtube.com') {
+            return 'youtubeMusic';
+        }
 
         if (host === 'youtube.com' || host.endsWith('.youtube.com')) {
             return 'youtube';
