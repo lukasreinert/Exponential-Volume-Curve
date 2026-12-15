@@ -1,7 +1,11 @@
 # Exponential Volume Curve
-Makes the YouTube, Youtube Music and Disney+ volume exponential so it's easier to select lower volumes.
+Applies a configurable exponential volume curve to YouTube, YouTube Music, Netflix, Prime Video and Disney+.
 
-Humans perceive loudness logarithmically, so exponential scaling makes the slider feel more natural and precise at low volumes.
+The curve changes how the player’s volume setting maps to the audio volume. Since perceived loudness does not change linearly with a slider, this can make quieter listening levels easier to select and adjust.
+
+Each service has its own exponent, so you can tune the curve independently. Higher values make low slider settings quieter and shift more of the volume increase toward the upper end; a value of 1 gives a linear response. To customize a service, edit its value in SERVICE_EXPONENTS near the top of the script.
+
+The script works in the background and does not add a settings menu.
 
 
 ## How to Install a User Script Manager
